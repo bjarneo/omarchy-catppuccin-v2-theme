@@ -2,9 +2,7 @@
 
 This dark theme pairs the Catppuccin palette with four Stillframe wallpapers. Each wallpaper has a silent intro that settles into the desktop image.
 
-[![Alpenglow, Transit, Tides, Wisteria](screenshots/gallery.webp)](screenshots/intros.mp4)
-
-[Watch the four intros together](screenshots/intros.mp4)
+![Alpenglow, Transit, Tides, Wisteria](screenshots/gallery.webp)
 
 ## Install
 
